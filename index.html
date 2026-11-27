@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Prescription Ordering Portal</title>
+    <style>
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        margin: 20px;
+      }
+      h1,
+      input,
+      select,
+      button {
+        display: block;
+        margin-bottom: 10px;
+        padding: 8px;
+        width: 250px;
+      }
+
+      button {
+        width: 270px;
+        background-color: #0066cc;
+        color: white;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #0052a3;
+      }
+
+      #statusMessage {
+        font-weight: bold;
+        margin-top: 15px;
+      }
+
+      #backOrderSection {
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding: 10px;
+        border: 1px solid;
+        width: 250px;
+      }
+
+      #orderHistory {
+        border: 1px solid;
+        padding: 10px;
+        width: 350px;
+        min-height: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Prescription Portal</h1>
+
+    <input id="accountNumber" placeholder="Pharmacy Account Number" />
+    <input id="barcode" placeholder="Prescription Barcode" />
+    <input id="patientName" placeholder="Patient Name" />
+    <select id="itemSelect">
+      <option value="">Select an item</option>
+    </select>
+
+    <input id="quantity" type="number" min="1" placeholder="Quantity" />
+
+    <button id="submitButton">Submit Order</button>
+
+    <p id="statusMessage"></p>
+    <h2>Order History</h2>
+    <ul id="orderHistory"></ul>
+    <script src="newOrder.js"></script>
+  </body>
+</html>
